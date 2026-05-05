@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Booking - ExploreWheels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ExploreWheels</h1>
+    <p>Your Ultimate Travel & Car Rental Experience</p>
+</header>
+
+<nav>
+    <a href="spots.html">Spots to Visit</a>
+    <a href="hotels.html">Hotels & Resorts</a>
+    <a href="booking.html">Vehicle Booking</a>
+    <a href="guide.html">Travel Guide</a>
+</nav>
+
+<section class="section">
+    <h2>Vehicle Booking</h2>
+
+    <form>
+        <label for="pickup">Pickup Location</label>
+        <input type="text" id="pickup" placeholder="Enter pickup location" required>
+
+        <label for="date">Rental Date</label>
+        <input type="date" id="date" required>
+
+        <label for="vehicle">Vehicle Type</label>
+        <select id="vehicle" required>
+            <option value="">Select vehicle</option>
+            <option value="sedan">Sedan</option>
+            <option value="suv">SUV</option>
+            <option value="van">Van</option>
+        </select>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="number">Phone Number</label>
+        <input type="number" id="number" placeholder="Enter your number" required>
+        
+
+        <button type="submit">Book Now</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 ExploreWheels. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
